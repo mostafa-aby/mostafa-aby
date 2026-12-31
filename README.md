@@ -13,6 +13,7 @@ models against experimental data.
 - 📄 [Curriculum vitae (PDF)](https://mostafa-aby.github.io/assets/cv.pdf)
 - 🎓 [Google Scholar](https://scholar.google.com/citations?user=bxRWCD4AAAAJ&hl=en)
 - 🆔 [ORCID](https://orcid.org/0009-0005-1025-2257)
+- 🏛️ [University of Maryland page](https://terpconnect.umd.edu/~mjafaria/)
 - 💼 [LinkedIn](https://www.linkedin.com/in/mostafa-aby)
 - ✉️ mjafaria@umd.edu
 
