@@ -6,8 +6,8 @@ Laboratory.
 
 My work is in **computational solid mechanics**: constitutive models for
 composite, brittle and soft materials, nonlinear finite element simulation of
-how they fail, and machine learning and Bayesian optimization to calibrate
-those models against experimental data.
+how they fail, and machine learning to calibrate those
+models against experimental data.
 
 - 🌐 **Website — [mostafa-aby.github.io](https://mostafa-aby.github.io)**
 - 📄 [Curriculum vitae (PDF)](https://mostafa-aby.github.io/assets/cv.pdf)
@@ -24,6 +24,6 @@ those models against experimental data.
 
 ### Toolbox
 
-`Python` · `MATLAB` · `Abaqus` · `Ansys Mechanical` · `PLAXIS 3D` · `SolidWorks` · `LAMMPS` · `PyTorch` · `Typst`
+`Python` · `MATLAB` · `Abaqus` · `Ansys Mechanical` · `PLAXIS 3D` · `SolidWorks` · `PyTorch` · `Typst`
 
 <sub>Also published as M. Jafarian Abyaneh · Mostafa J. Abyaneh · M. J. Abyaneh</sub>
